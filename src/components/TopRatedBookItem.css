@@ -1,0 +1,63 @@
+.book-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.top-book-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  height: 100%;
+  box-sizing: border-box;
+  transition: transform 0.2s ease;
+}
+
+.top-book-card:hover {
+  transform: translateY(-5px);
+}
+
+.top-book-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.top-book-title {
+  font-size: 17px;
+  margin: 15px 0 8px;
+  color: #1e293b;
+}
+
+.top-book-author {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.top-book-rating {
+  margin: 0;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 576px) {
+  .top-book-card {
+    padding: 10px;
+  }
+
+  .top-book-image {
+    height: 200px;
+  }
+
+  .top-book-title {
+    font-size: 14px;
+  }
+
+  .top-book-author,
+  .top-book-rating {
+    font-size: 12px;
+  }
+}
